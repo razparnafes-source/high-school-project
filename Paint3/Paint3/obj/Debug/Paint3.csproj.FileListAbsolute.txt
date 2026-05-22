@@ -1,0 +1,9 @@
+C:\Users\Raz\Desktop\Paint3\Paint3\bin\Debug\Paint3.exe.config
+C:\Users\Raz\Desktop\Paint3\Paint3\bin\Debug\Paint3.exe
+C:\Users\Raz\Desktop\Paint3\Paint3\bin\Debug\Paint3.pdb
+C:\Users\Raz\Desktop\Paint3\Paint3\obj\Debug\Paint3.csprojResolveAssemblyReference.cache
+C:\Users\Raz\Desktop\Paint3\Paint3\obj\Debug\Paint3.Form1.resources
+C:\Users\Raz\Desktop\Paint3\Paint3\obj\Debug\Paint3.Properties.Resources.resources
+C:\Users\Raz\Desktop\Paint3\Paint3\obj\Debug\Paint3.csproj.GenerateResource.Cache
+C:\Users\Raz\Desktop\Paint3\Paint3\obj\Debug\Paint3.exe
+C:\Users\Raz\Desktop\Paint3\Paint3\obj\Debug\Paint3.pdb
